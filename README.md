@@ -11,7 +11,11 @@
 #
 #### 一个android tv app，免费在线视频搜索与观看平台，可以免费观看最新影视剧，IPTV电视直播
 
+🏆本项目不再维护，由于开发初期未考虑好焦点管理，以致于后续维护成本增加，故放弃本项目，将内容迁移至Kotlin开发，新项目为]<a href="https://github.com/YUN73R/NeoTV" target="_blank">https://movie.douban.com</a>
+NeoTV[https://github.com/YUN73R/NeoTV]
+
 ## 项目简介
+
 本项目使用的技术栈如下：
 > react native (react-native-tvos) + expo + typescript
 
