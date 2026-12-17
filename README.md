@@ -17,10 +17,10 @@
 
 <details>
   <summary>点击查看项目封面图</summary>
-  <img align="center" src="https://raw.githubusercontent.com/YUN73R/NeoTV/refs/heads/main/src/assets/images/start.png" alt="项目截图" style="max-width:600px">
+  <img align="center" src="https://raw.githubusercontent.com/YUN73R/NeoTV-RN/refs/heads/main/src/assets/images/start.png" alt="项目截图" style="max-width:600px">
 </details>
 
-
+[README.md](../NeoTV/README.md)
 ### * 本项目只考虑安卓的构建打包，不考虑ios的任何相关配置，如有需要，可自行配置
 
 ##
